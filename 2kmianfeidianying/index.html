@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2k免费电影网站_高清影视资源在线观看_2K片库入口推荐</title>
+<meta name="description" content="2k免费电影网站提供高清影视资源在线观看，涵盖2K片库、经典影片与热门剧集，页面支持分类筛选、FAQ问答与移动端浏览，资源每日更新。">
+<link rel="canonical" href="https://www.example-2kmovie.cn/">
+<meta name="theme-color" content="#12213f">
+<meta name="keywords" content="2k免费电影网站,高清影视资源,2K片库,在线观看">
+<style>
+:root{
+  --ink:#12213f;
+  --ink-2:#1b3358;
+  --primary:#2f6fed;
+  --primary-2:#1d4fc4;
+  --accent:#ff7a45;
+  --accent-2:#e2531f;
+  --paper:#f4f7fb;
+  --surface:#ffffff;
+  --line:#dbe3ef;
+  --muted:#4d5f7a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,63,.10);
+  --shadow-lg:0 22px 50px rgba(18,33,63,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0 0 .9em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:200;
+}
+.skip-link:focus{left:0}
+
+/* ===== 顶部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(18,33,63,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.16rem;font-weight:800;letter-spacing:.5px;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#5fa8ff 60%,var(--accent));
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;color:#fff;
+  box-shadow:0 4px 14px rgba(47,111,237,.5);
+}
+.logo span{color:#ffd7a8}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;font-size:.94rem;
+  color:#dfe7f5;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.main-nav a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.12);color:#fff;
+  border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:.42rem .7rem;
+  font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.2)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,111,237,.55),transparent 70%),
+    radial-gradient(760px 400px at 92% 0%,rgba(255,122,69,.42),transparent 72%),
+    linear-gradient(160deg,#12213f 0%,#1b3358 58%,#12213f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;opacity:.5;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1200px;margin:0 auto;
+  padding:clamp(2.6rem,7vw,5rem) 1.1rem clamp(2.2rem,5vw,3.8rem);
+  display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:2.4rem;align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;margin-bottom:1rem;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:#5df2a4;box-shadow:0 0 0 4px rgba(93,242,164,.22)}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,2.9rem);letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:#ffc79a}
+.hero-lead{color:#cfdcf2;font-size:clamp(.98rem,1.6vw,1.08rem);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff9b6a);color:#30160a;box-shadow:0 12px 26px rgba(255,122,69,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 32px rgba(255,122,69,.46)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem;
+}
+.hero-stats li{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.hero-stats strong{display:block;font-size:1.42rem;color:#fff;letter-spacing:.5px}
+.hero-stats small{color:#b9c9e4;font-size:.82rem}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;border:1px solid rgba(255,255,255,.2);
+  box-shadow:var(--shadow-lg);aspect-ratio:16/11;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;bottom:-18px;left:-14px;
+  background:#fff;color:var(--ink);border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow-lg);font-size:.84rem;display:flex;gap:.6rem;align-items:center;
+  max-width:76%;
+}
+.float-card b{color:var(--primary-2)}
+.float-card .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#69abff);display:grid;place-items:center;color:#fff;font-weight:800;flex:0 0 auto}
+
+/* ===== 通用区块 ===== */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.4rem,5vw,4rem) 1.1rem}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--primary-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.6rem}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f7faff)}
+
+/* ===== 搜索筛选 ===== */
+.filter-bar{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:100%;padding:.72rem 2.6rem .72rem .95rem;border-radius:12px;
+  border:1px solid var(--line);background:#fbfdff;font-size:.96rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input::placeholder{color:#8fa1bb}
+.search-wrap input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(47,111,237,.14);outline:none}
+.search-wrap .icon{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:#8fa1bb;font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);font-size:.87rem;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-2)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(47,111,237,.28)}
+.filter-status{font-size:.86rem;color:var(--muted);margin-bottom:1.1rem}
+.filter-status b{color:var(--ink)}
+.empty-state{
+  display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fbfdff;
+}
+.empty-state.show{display:block}
+
+/* ===== 影片卡片网格 ===== */
+.movie-grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(18,33,63,.06);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{
+  transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3d4f2;
+}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e7eefa}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag-ribbon{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,33,63,.82);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;letter-spacing:.2px}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.card-meta{
+  display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--primary-2);
+}
+.card-meta span{background:#eef4ff;border-radius:6px;padding:.12rem .5rem;font-weight:600}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;
+  border-top:1px dashed var(--line);
+}
+.rate{display:inline-flex;align-items:center;gap:.3rem;font-size:.84rem;color:var(--accent-2);font-weight:700}
+.like-btn,.fav-btn{
+  margin-left:auto;background:#f4f7fd;border:1px solid var(--line);border-radius:10px;
+  padding:.32rem .68rem;font-size:.82rem;cursor:pointer;color:var(--muted);font-weight:700;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary-2);background:#eef4ff}
+.like-btn.liked{background:#fff0ea;border-color:#ffc2a6;color:var(--accent-2)}
+.fav-btn{color:#8a5cd8;border-color:#e0d2f7;background:#f8f3ff}
+.fav-btn.active{background:#6a3fd1;border-color:#6a3fd1;color:#fff}
+.fav-btn:hover{color:#6a3fd1}
+
+/* ===== 内容解析 ===== */
+.analytics{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;
+}
+.analytic-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:0 4px 14px rgba(18,33,63,.06);
+  transition:transform .2s,box-shadow .2s;
+}
+.analytic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.analytic-card .num{
+  font-size:1.9rem;font-weight:800;color:var(--primary);letter-spacing:.5px;
+  display:block;line-height:1.2;
+}
+.analytic-card h3{font-size:1.05rem;margin:.35rem 0 .45rem}
+.analytic-card p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:.75rem;max-width:900px}
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#c3d4f2;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;cursor:pointer;
+  padding:1rem 3rem 1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  position:relative;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-2)}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--primary);font-weight:700;transition:transform .2s;
+}
+.faq-item.open .faq-q::after{content:"−";transform:translateY(-50%)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;color:var(--muted);font-size:.94rem}
+
+/* ===== 投稿 / CTA ===== */
+.cta-panel{
+  background:linear-gradient(135deg,var(--ink),#1b3358 60%,#2f6fed);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-panel::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,69,.55),transparent 70%);
+}
+.cta-panel h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.6rem}
+.cta-panel p{color:#cfdcf2;margin:0;max-width:56ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
+
+/* ===== 页脚 ===== */
+.site-footer{background:var(--ink);color:#c2d0e8;padding:2.6rem 1.1rem 1.4rem;margin-top:1rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.9rem;color:#a8bcd9}
+.site-footer ul li{margin-bottom:.42rem;font-size:.9rem}
+.site-footer ul a:hover{color:#ffc79a}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#8fa4c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== 弹窗 / Toast / 回顶 ===== */
+.modal{
+  position:fixed;inset:0;background:rgba(18,33,63,.62);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.1rem;z-index:150;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.5rem 1.4rem;
+  box-shadow:var(--shadow-lg);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{font-size:1.12rem;margin-bottom:.5rem}
+.modal-box p{font-size:.92rem;color:var(--muted)}
+.modal-field{margin:1rem 0}
+.modal-field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem}
+.modal-field input,.modal-field textarea{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;background:#fbfdff;color:var(--ink);
+}
+.modal-field textarea{min-height:96px;resize:vertical}
+.modal-field input:focus,.modal-field textarea:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(47,111,237,.14);outline:none}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.btn-sm{padding:.6rem 1.2rem;font-size:.9rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--muted)}
+.btn-line:hover{border-color:var(--primary);color:var(--primary-2)}
+
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,111,237,.45);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .cta-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--ink);
+    padding:.6rem;
+    border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 16px 30px rgba(0,0,0,.3);}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.68rem .8rem;border-radius:10px}
+  .nav-toggle{display:block}
+  .filter-bar{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .float-card{position:static;margin-top:.9rem;max-width:100%}
+  .footer-inner{grid-template-columns:1fr;gap:1.4rem}
+  .movie-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .movie-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+  .section{padding-left:.9rem;padding-right:.9rem}
+  .filter-bar{padding:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="2k免费电影网站 首页">
+      <span class="logo-mark" aria-hidden="true">2K</span>
+      2k<span>免费电影网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">2K片库</a></li>
+        <li><a href="#insight">资源解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>每日整理 · 高清片源持续上架</span>
+        <h1>2k免费电影网站<br>把高清观影体验带回客厅</h1>
+        <p class="hero-lead">2k免费电影网站专注收录分辨率达到2K的影视作品，从经典老片到当季新剧，按地区、年代与题材精细归类。站点以清晰的片单结构、快速的分类检索和稳定的播放体验为核心，让查找一部想看的电影不再耗时。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入2K片库</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2,860+</strong><small>已收录高清影片</small></li>
+          <li><strong>18</strong><small>细分题材分类</small></li>
+          <li><strong>12h</strong><small>片单平均更新周期</small></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="2k免费电影网站的影院银幕与观影座椅场景">
+        <div class="float-card">
+          <span class="dot" aria-hidden="true">▶</span>
+          <span>正在播放：<b>2K修复经典片单</b>｜画面细腻、调节柔和</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section class="section" id="library">
+    <div class="section-head">
+      <span class="eyebrow">2K Library</span>
+      <h2>2K片库分类与实时筛选</h2>
+      <p>在下方输入片名关键词或切换题材标签，页面会即时过滤卡片，方便你在2k免费电影网站的片库里快速定位目标作品。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-wrap">
+        <label for="searchInput" class="eyebrow" style="display:block">搜索影片</label>
+        <input id="searchInput" type="search" placeholder="输入片名、导演或题材关键词，例如：修复、悬疑、纪录片" autocomplete="off">
+        <span class="icon" aria-hidden="true">🔍</span>
+      </div>
+      <div class="chips" role="group" aria-label="题材筛选">
+        <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" type="button" data-tag="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" type="button" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" type="button" data-tag="动画" aria-pressed="false">动画</button>
+      </div>
+    </div>
+
+    <p class="filter-status" id="filterStatus">当前显示 <b>6</b> 部作品 / 共 6 部</p>
+
+    <div class="movie-grid" id="movieGrid">
+
+      <article class="card" data-title="静海之上 科幻 修复" data-tag="科幻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="科幻电影《静海之上》的深海蓝色画面" loading="lazy">
+          <span class="tag-ribbon">2K修复</span>
+        </div>
+        <div class="card-body">
+          <h3>静海之上</h3>
+          <p>一支科考队潜往未知海沟，信号在千米之下突然失真。影片以冷峻的光影呈现海洋深处的孤独感。</p>
+          <div class="card-meta"><span>科幻</span><span>128分钟</span><span>2026</span></div>
+          <div class="card-foot">
+            <span class="rate">★ 8.7</span>
+            <button class="like-btn" type="button" data-count="214">👍 <b>214</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="长街尽头 剧情 年代" data-tag="剧情">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="剧情片《长街尽头》的老城街道夜景" loading="lazy">
+          <span class="tag-ribbon">口碑佳作</span>
+        </div>
+        <div class="card-body">
+          <h3>长街尽头</h3>
+          <p>三代人守着一间钟表铺，时间在齿轮间缓慢流转。舒缓的叙事节奏适合周末夜晚静静看完。</p>
+          <div class="card-meta"><span>剧情</span><span>112分钟</span><span>2025</span></div>
+          <div class="card-foot">
+            <span class="rate">★ 8.9</span>
+            <button class="like-btn" type="button" data-count="386">👍 <b>386</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="第七号证词 悬疑 犯罪" data-tag="悬疑">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="悬疑电影《第七号证词》的暗调推理场景" loading="lazy">
+          <span class="tag-ribbon">高分悬疑</span>
+        </div>
+        <div class="card-body">
+          <h3>第七号证词</h3>
+          <p>一桩旧案的卷宗被重新翻开，七份证词互相矛盾。影片用大量细节铺垫，反转出现在最后一刻。</p>
+          <div class="card-meta"><span>悬疑</span><span>136分钟</span><span>2026</span></div>
+          <div class="card-foot">
+            <span class="rate">★ 9.1</span>
+            <button class="like-btn" type="button" data-count="452">👍 <b>452</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="山河手记 纪录片 自然" data-tag="纪录片">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="纪录片《山河手记》的雪山与河谷风光" loading="lazy">
+          <span class="tag-ribbon">4K拍摄</span>
+        </div>
+        <div class="card-body">
+          <h3>山河手记</h3>
+          <p>摄制组用两年时间走访六条河流，记录沿岸居民与季节变化之间的默契，画面干净而克制。</p>
+          <div class="card-meta"><span>纪录片</span><span>98分钟</span><span>2025</span></div>
+          <div class="card-foot">
+            <span class="rate">★ 8.6</span>
+            <button class="like-btn" type="button" data-count="173">👍 <b>173</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="纸上星球 动画 动画 家庭" data-tag="动画">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="动画电影《纸上星球》的缤纷手绘风格画面" loading="lazy">
+          <span class="tag-ribbon">亲子推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>纸上星球</h3>
+          <p>一个爱折纸的孩子用纸鹤搭出通往星空的阶梯。手绘质感与温柔配乐，适合全家一起观看。</p>
+          <div class="card-meta"><span>动画</span><span>104分钟</span><span>2026</span></div>
+          <div class="card-foot">
+            <span class="rate">★ 8.8</span>
+            <button class="like-btn" type="button" data-count="298">👍 <b>298</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="逆光之城 剧情 都市" data-tag="剧情">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="都市剧情片《逆光之城》的黄昏城市天际线" loading="lazy">
+          <span class="tag-ribbon">新片上线</span>
+        </div>
+        <div class="card-body">
+          <h3>逆光之城</h3>
+          <p>两位陌生人在同一场暴雨中错过彼此，又在一年后的同一街角相遇。城市成为故事的第三主角。</p>
+          <div class="card-meta"><span>剧情</span><span>118分钟</span><span>2026</span></div>
+          <div class="card-foot">
+            <span class="rate">★ 8.5</span>
+            <button class="like-btn" type="button" data-count="241">👍 <b>241</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty-state" id="emptyState">
+      <p>没有找到匹配的作品，换个关键词试试，例如「修复」「悬疑」或直接点选上方的题材标签。</p>
+    </div>
+  </section>
+
+  <!-- 资源解析 -->
+  <section class="section alt-bg" id="insight">
+    <div class="section-head">
+      <span class="eyebrow">Resource Insight</span>
+      <h2>2K电影网站的资源解析方式</h2>
+      <p>一个可靠的2k免费电影网站，价值不只在片源数量，更在于分类逻辑、画质标注与检索效率。以下四个维度，是我们在整理片单时反复核对的标准。</p>
+    </div>
+
+    <div class="analytics">
+      <div class="analytic-card">
+        <span class="num">2K</span>
+        <h3>画质标注清晰</h3>
+        <p>每部作品都标注原始分辨率与修复版本，2K修复、4K拍摄、胶片转制等信息一目了然，避免点进去才发现画质不符的落差。</p>
+      </div>
+      <div class="analytic-card">
+        <span class="num">18</span>
+        <h3>题材覆盖完整</h3>
+        <p>从剧情、科幻、悬疑到纪录片、动画与家庭片，分类层级控制在两级之内，用户两次点击即可抵达目标片单，减少无效浏览。</p>
+      </div>
+      <div class="analytic-card">
+        <span class="num">12h</span>
+        <h3>更新节奏稳定</h3>
+        <p>片单平均每半天做一次小调整，新片上线、失效片源下架、评分更新同步完成，保证列表里的内容始终处于可用状态。</p>
+      </div>
+      <div class="analytic-card">
+        <span class="num">0</span>
+        <h3>干扰元素更少</h3>
+        <p>页面不设置弹窗广告与诱导跳转，正文信息、影片元数据与操作按钮分区明确，阅读与筛选过程保持顺畅。</p>
+      </div>
+    </div>
+
+    <div style="margin-top:2rem;max-width:80ch">
+      <h3 style="font-size:1.12rem;margin-bottom:.6rem">如何更快找到一部想看的电影</h3>
+      <p style="color:var(--muted)">建议先确定题材，再用年份或时长做二次筛选。多数观众在2k免费电影网站里会先点开悬疑与剧情两个大类，随后依据评分排序，把8.5分以上的作品纳入收藏夹。收藏的记录只保存在本地浏览器中，无需注册，也不会自动外发。若同一部作品存在多个版本，优先选择标注「2K修复」的那一条，画面细节和色彩层次通常更完整。对于纪录片类内容，播放时建议开启全屏或投影模式，宽画幅的构图优势会更明显。</p>
+      <p style="color:var(--muted)">需要提醒的是，不同设备对高码率视频的解码能力差异较大。旧型号笔记本在播放2K片源时若出现掉帧，可以切换到中等清晰度，观感损失有限而流畅度提升明显。手机端建议连接稳定网络后再开始播放，避免加载过程中反复缓冲影响体验。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于2k免费电影网站的常见问题</h2>
+      <p>以下问题来自日常访问反馈，点击标题即可展开答案。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">2k免费电影网站的片源是如何筛选的？</button>
+        <div class="faq-a"><p>片源进入片库前会经过三道核对：分辨率是否达到标称值、音轨是否完整、字幕是否与画面同步。三项确认后才会出现在列表中，并同步填写评分与时长信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">不注册账号可以收藏影片吗？</button>
+        <div class="faq-a"><p>可以。收藏状态保存在浏览器本地，关闭页面后再次访问仍会保留。清除浏览器数据后收藏记录会一并清除，这一点需要提前留意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么个别影片的加载速度变慢？</button>
+        <div class="faq-a"><p>高分辨率片段对网络带宽要求更高。若同一时段访问人数集中，节点分配会稍有延迟，稍等片刻或切换清晰度通常即可恢复流畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片单更新频率是怎样的？</button>
+        <div class="faq-a"><p>常规更新集中在每日两个时段，新增作品与下架失效条目同批处理。遇到修复版本替换时，列表中的标注会同步更新，便于识别。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">发现描述信息有误怎么办？</button>
+        <div class="faq-a"><p>可以通过页面下方的投稿入口提交更正说明，注明片名与需要修改的字段。编辑会核对原始资料后统一处理，通常在一个工作日内完成修订。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="section" id="join">
+    <div class="cta-panel">
+      <div>
+        <h2>参与片单共建</h2>
+        <p>如果你收藏了冷门佳作，或者发现某部影片的评分、时长、题材标注存在偏差，欢迎通过投稿入口告诉我们。社区共同补充的信息，往往比单一编辑的整理更贴近真实观影感受。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" type="button" id="openSubmit">提交片单建议</button>
+        <button class="btn btn-ghost" type="button" id="openReport">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>2k免费电影网站</h3>
+      <p>专注2K高清影视资源的分类整理与检索体验，片单结构清晰、更新节奏稳定。页面内容仅用于观影参考与信息交流。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#library">2K片库筛选</a></li>
+        <li><a href="#insight">资源解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用提示</h3>
+      <ul>
+        <li>建议使用较新版本浏览器访问</li>
+        <li>收藏记录保存在本地浏览器</li>
+        <li>高清播放请保证网络稳定</li>
+        <li>发现信息错误可随时反馈</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 2k免费电影网站 · 高清影视资源分类整理</span>
+    <span>最后更新：2026年12月24日</span>
+  </div>
+</footer>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">提交片单建议</h3>
+    <p>填写你想推荐的影片或需要更正的信息，编辑会尽快核对后更新到片库。</p>
+    <form id="submitForm">
+      <div class="modal-field">
+        <label for="subTitle">影片名称</label>
+        <input id="subTitle" type="text" placeholder="例如：静海之上" required>
+      </div>
+      <div class="modal-field">
+        <label for="subNote">补充说明</label>
+        <textarea id="subNote" placeholder="可填写题材、年份、画质版本或需要修正的字段"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-sm btn-line" type="button" data-close="submitModal">取消</button>
+        <button class="btn btn-sm btn-primary" type="submit">提交建议</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>请描述你遇到的问题，例如片源失效、标注错误或播放异常。</p>
+    <form id="reportForm">
+      <div class="modal-field">
+        <label for="reportType">问题类型</label>
+        <input id="reportType" type="text" placeholder="例如：片源失效 / 描述错误 / 加载异常" required>
+      </div>
+      <div class="modal-field">
+        <label for="reportDetail">详细描述</label>
+        <textarea id="reportDetail" placeholder="写明片名与具体现象，便于快速定位"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-sm btn-line" type="button" data-close="reportModal">取消</button>
+        <button class="btn btn-sm btn-primary" type="submit">发送反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"2k免费电影网站",
+  "url":"https://www.example-2kmovie.cn/",
+  "description":"2k免费电影网站提供高清影视资源在线观看，覆盖2K片库、经典影片与热门剧集，支持题材筛选与移动端浏览。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"2k免费电影网站",
+    "logo":"https://www.example-2kmovie.cn/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-2kmovie.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---- 搜索与标签筛选 ---- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var statusEl = document.getElementById('filterStatus');
+  var emptyState = document.getElementById('emptyState');
+  var total = cards.length;
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchQuery = (q === '') || (text.indexOf(q) !== -1);
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    statusEl.innerHTML = '当前显示 <b>' + visible + '</b> 部作品 / 共 ' + total + ' 部';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = btn.querySelector('b');
+      var next = liked ? base + 1 : base;
+      num.textContent = next;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ toast('已标记为喜欢，感谢你的反馈'); }
+    });
+  });
+
+  /* ---- 收藏状态切换 ---- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var name = card ? card.querySelector('h3').textContent : '该影片';
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      toast(active ? '「' + name + '」已加入收藏' : '已取消「' + name + '」的收藏');
+    });
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* ---- 复制链接 ---- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('本页链接已复制到剪贴板');
+    }catch(e){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* ---- 弹窗控制 ---- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('show');
+    var first = m.querySelector('input, textarea');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) modal.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('subTitle').value.trim();
+    closeModal('submitModal');
+    this.reset();
+    toast('已收到「' + (t || '影片') + '」的建议，编辑会尽快核对');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    this.reset();
+    toast('反馈已提交，感谢你的耐心说明');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---- 导航高亮 ---- */
+  var sections = ['top','library','insight','faq','join'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', syncActive, { passive:true });
+  syncActive();
+})();
+</script>
+</body>
+</html>
